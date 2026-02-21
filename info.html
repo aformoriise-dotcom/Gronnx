@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om Grønnx – Grønnx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #43ffc7;
+      font-family: 'Outfit', sans-serif;
+      color: #000;
+      overflow-x: hidden;
+    }
+
+    .left-sidebar {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 220px;
+      height: 100vh;
+      padding: 1.5rem 1.25rem;
+      border-right: 1px solid #e0e0e0;
+      background: #ffd4b8;
+    }
+
+    .left-sidebar .sidebar-logo-link {
+      display: block;
+      margin-bottom: 2rem;
+    }
+
+    .left-sidebar .sidebar-logo {
+      display: block;
+      width: 100%;
+      max-width: 180px;
+      height: auto;
+    }
+
+    .left-sidebar nav {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 0;
+    }
+
+    .left-sidebar a {
+      display: block;
+      padding: 0.4rem 0;
+      font-size: 0.95rem;
+      color: #000;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .left-sidebar a:hover {
+      color: #b32d2e;
+    }
+
+    .left-sidebar .nav-active {
+      color: #b32d2e;
+      font-weight: 600;
+    }
+
+    .page-content {
+      margin-left: 220px;
+      padding: 3rem 2rem 4rem;
+      max-width: 720px;
+    }
+
+    .info-page h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      margin-bottom: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .info-page p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+      color: #000;
+    }
+
+    .info-page .services-intro {
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .info-page ul {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .info-page li {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 0.5rem;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .info-page li::before {
+      content: "–";
+      position: absolute;
+      left: 0;
+      color: #b32d2e;
+      font-weight: 600;
+    }
+
+    .info-page .tagline {
+      font-weight: 600;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <aside class="left-sidebar">
+    <a href="index.html" class="sidebar-logo-link">
+      <img src="assets/logo.png" alt="Grønnx" class="sidebar-logo">
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="info.html" class="nav-active">Info</a>
+      <a href="kontakt.html">Kontakt oss</a>
+    </nav>
+  </aside>
+
+  <div class="page-content">
+    <article class="info-page">
+      <h1>🌿 Hage & Snøservice – Ungdomsbedrift info</h1>
+
+      <p>Vi er en engasjert og pålitelig ungdomsbedrift som tilbyr profesjonelt hagearbeid om våren, sommeren og høsten – og snømåking og vintervedlikehold når kulda kommer.</p>
+
+      <p>Vi hjelper både privatpersoner og små bedrifter med:</p>
+      <ul>
+        <li>Klipping av plen</li>
+        <li>Luking og vedlikehold av bed</li>
+        <li>Hekketøy og beskjæring</li>
+        <li>Rydding av hage og bortkjøring av hageavfall</li>
+        <li>Løvblåsing og sesongklargjøring</li>
+        <li>Snømåking av gårdsplasser og innkjørsler</li>
+        <li>Strøing ved glatt føre</li>
+      </ul>
+
+      <p>Som ungdomsbedrift er vi opptatt av kvalitet, punktlighet og god service. Vi jobber effektivt, er lærevillige og legger stolthet i å levere et resultat kundene våre blir fornøyde med.</p>
+
+      <p class="tagline">Ta kontakt for en uforpliktende prat – vi stiller opp når du trenger oss.</p>
+    </article>
+  </div>
+</body>
+</html>
